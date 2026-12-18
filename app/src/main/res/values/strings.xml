@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Agenda</string>
+
+    <!-- Setup -->
+    <string name="onboarding_title">Welcome</string>
+    <string name="onboarding_subtitle">Tell us who you are and where you are. We\'ll use your city for the map and the weather.</string>
+    <string name="field_name">Your name</string>
+    <string name="field_city">Your city</string>
+    <string name="action_get_started">Get started</string>
+    <string name="error_name_empty">Enter your name</string>
+    <string name="error_city_empty">Enter your city</string>
+    <string name="error_too_long">Keep it under %1$d characters</string>
+
+    <!-- Map -->
+    <string name="mode_car">Car</string>
+    <string name="mode_bike">Bike</string>
+    <string name="mode_foot">Walk</string>
+    <string name="hint_pick_start">Tap the map to set your start</string>
+    <string name="hint_pick_end">Now tap your destination</string>
+    <string name="route_loading">Finding the route…</string>
+    <string name="route_failed">Couldn\'t find a route. Check your connection or try other points.</string>
+    <string name="route_summary">%1$s · %2$s</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="distance_km">%1$.1f km</string>
+    <string name="duration_min">%1$d min</string>
+    <string name="duration_h_min">%1$d h %2$d min</string>
+    <string name="city_not_found">Couldn\'t find your city, so this is the world view.</string>
+    <string name="action_clear">Clear</string>
+    <string name="map_attribution">© OpenStreetMap contributors · Routing by OSRM (FOSSGIS)</string>
+
+    <!-- Events and agenda -->
+    <string name="action_add_event">Add event</string>
+    <string name="action_agenda">Agenda</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="new_event_title">New event</string>
+    <string name="event_place">Pinned at %1$.5f, %2$.5f</string>
+    <string name="field_event_title">What is it? (for example, School)</string>
+    <string name="field_date">Date</string>
+    <string name="field_start">Starts</string>
+    <string name="field_end">Ends</string>
+    <string name="field_repeat">Repeat</string>
+    <string name="repeat_none">Doesn\'t repeat</string>
+    <string name="repeat_daily">Every day</string>
+    <string name="repeat_weekdays">Weekdays</string>
+    <string name="repeat_weekly">Every week</string>
+    <string name="error_title_empty">Give it a title</string>
+    <string name="error_end_before_start">The end time must be after the start time</string>
+    <string name="agenda_title">Agenda</string>
+    <string name="agenda_empty">Nothing coming up yet. Pin a place on the map, then tap + to add something.</string>
+    <string name="agenda_when">%1$s · %2$s – %3$s</string>
+
+    <!-- Place types and categories -->
+    <string name="type_home">Home</string>
+    <string name="type_office">Office</string>
+    <string name="type_other">Others</string>
+    <string name="type_event">Event</string>
+    <string name="field_type">Save as</string>
+    <string name="field_category">Category</string>
+    <string name="category_none">None</string>
+    <string name="category_new">New category…</string>
+    <string name="new_category_title">New category</string>
+    <string name="field_category_name">Name (for example, Friends)</string>
+    <string name="action_add">Add</string>
+    <string name="agenda_filter_all">All</string>
+    <string name="agenda_type_category">%1$s · %2$s</string>
+
+    <!-- Directions to an event -->
+    <string name="upcoming_title">Next up</string>
+    <string name="upcoming_none">No upcoming events.</string>
+    <string name="action_directions">Directions</string>
+    <string name="location_denied">Location permission is needed to get directions from where you are.</string>
+    <string name="location_unavailable">Couldn\'t find your location. Check that location is turned on.</string>
+</resources>
